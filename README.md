@@ -6,9 +6,8 @@ Submission Date: 13 December, 2026
 Instructor: Prof. Stefano Galelli
 
 
-This file is meant to explain the order in which to run our scripts and any software/packages required to reproduce these results.
+This file is meant to explain the order in which to run our scripts and any software/packages required to reproduce the project results.
 
----
 
 ## 1. Running the code
 
@@ -24,7 +23,7 @@ python3 make_slide_figures.py                 # slide figures   -> out_slides/ (
 python3 lsrd_model_presentation_colors.py     # blue-color figures -> out_presentation_colors/
 ```
 
-- **Rebuilding the model inputs** (only if you re-download data): `python3 prep_dart.py "../../4 Data/raw DART downloads" data`. This was also tested on Dec 13 and reproduces `data/` exactly. It accepts both the original download folder names and the names used in `4 Data`.
+- **Rebuilding the model inputs** : `python3 prep_dart.py "../../4 Data/raw DART downloads" data`. This was also tested on Dec 13 and reproduces `data/` exactly. It accepts both the original download folder names and the names used in `4 Data`.
 - **Do not run `lsrd_model_v1.py`** unless you want the old v1 model. It saves to `out/` and would overwrite the current figures; its saved results are in `out_v1/`.
 - `README.md` inside `sim/` documents the model chain, data files and outputs in more detail.
 
