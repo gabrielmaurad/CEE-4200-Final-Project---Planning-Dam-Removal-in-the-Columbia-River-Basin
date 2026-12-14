@@ -1,0 +1,15 @@
+species,SAR_target_pct,config,E_lost_aMW
+chinook,0.652,remove IHR,190.8
+chinook,0.825,remove LGS,229.6
+chinook,0.999,remove LGS+IHR,420.4
+chinook,1.172,remove LGR+LGS+IHR,657.5
+chinook,1.345,remove LGR+LGS+LMN,709.2
+chinook,1.519,remove LGR+LGS+LMN+IHR,900.0
+chinook,1.692,remove LGR+LGS+LMN+IHR,900.0
+steelhead,0.829,remove IHR,190.8
+steelhead,1.295,remove LGS,229.6
+steelhead,1.761,remove LGS+IHR,420.4
+steelhead,2.227,remove LGR+LGS+IHR,657.5
+steelhead,2.692,remove LGR+LGS+LMN+IHR,900.0
+steelhead,3.158,remove LGR+LGS+LMN+IHR,900.0
+steelhead,3.624,remove LGR+LGS+LMN+IHR,900.0

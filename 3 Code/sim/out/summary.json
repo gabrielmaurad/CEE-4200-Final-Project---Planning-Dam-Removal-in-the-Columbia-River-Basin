@@ -1,0 +1,263 @@
+{
+  "assumptions": {
+    "v_free_ms": 2.0,
+    "E_total_aMW": 900.0,
+    "mcnary_pool_ft": 339.0,
+    "n_dams": 8,
+    "spring": [
+      "04-15",
+      "05-31"
+    ],
+    "fit_years": [
+      1994,
+      2018
+    ],
+    "css_years": [
+      2000,
+      2017
+    ],
+    "test_years": [
+      2019,
+      2021
+    ],
+    "sar_goal_pct": 2.0
+  },
+  "eta": 0.7526796038398259,
+  "sd_ocean": {
+    "SST": 0.6570060260763623,
+    "Upwelling": 13.718659469277124
+  },
+  "mean_spring_flow_LGR_kcfs": 97.15811550151976,
+  "dam_summary": {
+    "LGR": {
+      "mean_head_ft": 99.71,
+      "mean_turbine_flow_kcfs": 37.31,
+      "mean_spring_flow_kcfs": 97.16,
+      "mean_spring_spill_pct": 31.05,
+      "E_mean_aMW": 237.1,
+      "E_min_year_aMW": 140.78,
+      "E_max_year_aMW": 408.53,
+      "PITPH_share_mean": 0.14
+    },
+    "LGS": {
+      "mean_head_ft": 97.07,
+      "mean_turbine_flow_kcfs": 37.18,
+      "mean_spring_flow_kcfs": 94.22,
+      "mean_spring_spill_pct": 31.73,
+      "E_mean_aMW": 229.59,
+      "E_min_year_aMW": 135.57,
+      "E_max_year_aMW": 391.1,
+      "PITPH_share_mean": 0.14
+    },
+    "LMN": {
+      "mean_head_ft": 99.93,
+      "mean_turbine_flow_kcfs": 38.09,
+      "mean_spring_flow_kcfs": 96.03,
+      "mean_spring_spill_pct": 31.51,
+      "E_mean_aMW": 242.47,
+      "E_min_year_aMW": 135.89,
+      "E_max_year_aMW": 415.85,
+      "PITPH_share_mean": 0.14
+    },
+    "IHR": {
+      "mean_head_ft": 99.52,
+      "mean_turbine_flow_kcfs": 30.1,
+      "mean_spring_flow_kcfs": 98.68,
+      "mean_spring_spill_pct": 56.71,
+      "E_mean_aMW": 190.84,
+      "E_min_year_aMW": 134.64,
+      "E_max_year_aMW": 317.61,
+      "PITPH_share_mean": 0.09
+    }
+  },
+  "fish": {
+    "chinook": {
+      "v2 (with ocean)": {
+        "beta": {
+          "b0": -3.2078,
+          "WTT": -0.0878,
+          "PITPH": -0.1746,
+          "SST": -0.3957,
+          "UPW": 0.0255
+        },
+        "r_css": 0.6537331277108486,
+        "r_css_out_of_sample": 0.6148901860341457,
+        "rmse_logit": 0.7322229849278984,
+        "r_dart": 0.6272010998731034,
+        "n_dart": 21,
+        "test_years": [
+          {
+            "year": 2019,
+            "model": 0.87,
+            "dart": 0.51,
+            "dart_CI": [
+              0.31,
+              0.72
+            ],
+            "inside_CI": false
+          },
+          {
+            "year": 2020,
+            "model": 0.65,
+            "dart": 1.53,
+            "dart_CI": [
+              1.27,
+              1.8
+            ],
+            "inside_CI": false
+          },
+          {
+            "year": 2021,
+            "model": 0.75,
+            "dart": 0.63,
+            "dart_CI": [
+              0.49,
+              0.78
+            ],
+            "inside_CI": true
+          }
+        ]
+      },
+      "v1 form (no ocean)": {
+        "beta": {
+          "b0": -3.0036,
+          "WTT": -0.0878,
+          "PITPH": -0.1746,
+          "SST": 0.0,
+          "UPW": 0.0
+        },
+        "r_css": 0.4128536616702837,
+        "r_css_out_of_sample": 0.5334574852976026,
+        "rmse_logit": 0.8975562524671467,
+        "r_dart": 0.32863385630089337,
+        "n_dart": 21,
+        "test_years": [
+          {
+            "year": 2019,
+            "model": 0.88,
+            "dart": 0.51,
+            "dart_CI": [
+              0.31,
+              0.72
+            ],
+            "inside_CI": false
+          },
+          {
+            "year": 2020,
+            "model": 0.82,
+            "dart": 1.53,
+            "dart_CI": [
+              1.27,
+              1.8
+            ],
+            "inside_CI": false
+          },
+          {
+            "year": 2021,
+            "model": 0.42,
+            "dart": 0.63,
+            "dart_CI": [
+              0.49,
+              0.78
+            ],
+            "inside_CI": false
+          }
+        ]
+      }
+    },
+    "steelhead": {
+      "v2 (with ocean)": {
+        "beta": {
+          "b0": -1.6871,
+          "WTT": -0.1658,
+          "PITPH": -0.0753,
+          "SST": -0.1674,
+          "UPW": 0.0109
+        },
+        "r_css": 0.6758541767590882,
+        "r_css_out_of_sample": 0.11354439150405683,
+        "rmse_logit": 0.8541635146351548,
+        "r_dart": 0.5487463358620923,
+        "n_dart": 20,
+        "test_years": [
+          {
+            "year": 2019,
+            "model": 1.33,
+            "dart": 0.23,
+            "dart_CI": [
+              0.07,
+              0.39
+            ],
+            "inside_CI": false
+          },
+          {
+            "year": 2020,
+            "model": 0.81,
+            "dart": 1.43,
+            "dart_CI": [
+              1.11,
+              1.76
+            ],
+            "inside_CI": false
+          },
+          {
+            "year": 2021,
+            "model": 0.29,
+            "dart": 0.48,
+            "dart_CI": [
+              0.34,
+              0.62
+            ],
+            "inside_CI": false
+          }
+        ]
+      },
+      "v1 form (no ocean)": {
+        "beta": {
+          "b0": -1.5953,
+          "WTT": -0.1658,
+          "PITPH": -0.0753,
+          "SST": 0.0,
+          "UPW": 0.0
+        },
+        "r_css": 0.6028739260646913,
+        "r_css_out_of_sample": -0.9676309799375128,
+        "rmse_logit": 0.9436686535582629,
+        "r_dart": 0.46404376466248926,
+        "n_dart": 20,
+        "test_years": [
+          {
+            "year": 2019,
+            "model": 1.34,
+            "dart": 0.23,
+            "dart_CI": [
+              0.07,
+              0.39
+            ],
+            "inside_CI": false
+          },
+          {
+            "year": 2020,
+            "model": 0.89,
+            "dart": 1.43,
+            "dart_CI": [
+              1.11,
+              1.76
+            ],
+            "inside_CI": false
+          },
+          {
+            "year": 2021,
+            "model": 0.23,
+            "dart": 0.48,
+            "dart_CI": [
+              0.34,
+              0.62
+            ],
+            "inside_CI": false
+          }
+        ]
+      }
+    }
+  }
+}

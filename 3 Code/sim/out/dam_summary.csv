@@ -1,0 +1,5 @@
+dam,mean_head_ft,mean_turbine_flow_kcfs,mean_spring_flow_kcfs,mean_spring_spill_pct,E_mean_aMW,E_min_year_aMW,E_max_year_aMW,PITPH_share_mean
+LGR,99.714,37.312,97.158,31.053,237.103,140.781,408.528,0.139
+LGS,97.068,37.181,94.224,31.731,229.587,135.572,391.101,0.137
+LMN,99.928,38.092,96.025,31.513,242.472,135.892,415.855,0.137
+IHR,99.522,30.098,98.677,56.707,190.838,134.64,317.606,0.087

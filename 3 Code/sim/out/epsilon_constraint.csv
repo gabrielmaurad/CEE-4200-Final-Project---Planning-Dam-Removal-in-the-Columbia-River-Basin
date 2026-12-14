@@ -1,0 +1,17 @@
+SAR_target_pct,best_config,E_lost_aMW,SAR_pct,species
+0.745,keep all,0.0,0.745,chinook
+0.898,remove IHR,190.8,0.898,chinook
+0.937,remove LGS,229.6,0.993,chinook
+1.133,remove LGS+IHR,420.4,1.201,chinook
+1.254,remove LGR+LGS,466.7,1.267,chinook
+1.449,remove LGR+LGS+IHR,657.5,1.537,chinook
+1.604,remove LGR+LGS+LMN,709.2,1.604,chinook
+1.95,remove LGR+LGS+LMN+IHR,900.0,1.95,chinook
+1.011,keep all,0.0,1.011,steelhead
+1.329,remove IHR,190.8,1.329,steelhead
+1.388,remove LGS,229.6,1.534,steelhead
+1.836,remove LGS+IHR,420.4,2.034,steelhead
+2.124,remove LGR+LGS,466.7,2.169,steelhead
+2.606,remove LGR+LGS+IHR,657.5,2.894,steelhead
+3.025,remove LGR+LGS+LMN,709.2,3.025,steelhead
+4.06,remove LGR+LGS+LMN+IHR,900.0,4.06,steelhead

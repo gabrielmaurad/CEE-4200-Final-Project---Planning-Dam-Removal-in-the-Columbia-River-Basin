@@ -1,0 +1,136 @@
+{
+ "chinook": {
+  "b0": -3.049572208784044,
+  "b_WTT_per_day": -0.08637183789388059,
+  "b_PITPH_per_passage": -0.1675873211238383,
+  "weak": [
+   -4.2062,
+   -0.0489,
+   0.0
+  ],
+  "strong": [
+   -1.8929,
+   -0.1238,
+   -0.3352
+  ],
+  "corr_all": 0.4127005250578423,
+  "corr_out_of_sample": 0.5338314171469034,
+  "oos_years": [
+   1994,
+   1995,
+   1996,
+   1997,
+   1998,
+   1999,
+   2018
+  ],
+  "rmse_logit": 0.8950993264544852,
+  "snake_only_regression": {
+   "b": [
+    -3.6729853584641097,
+    -0.05468247608437918,
+    -0.15630354639760152
+   ],
+   "se": [
+    0.7090986544091399,
+    0.03862815464429319,
+    0.24069983560421343
+   ],
+   "R2": 0.17147942262469973
+  }
+ },
+ "steelhead": {
+  "b0": -1.5768677568849931,
+  "b_WTT_per_day": -0.1657938620711085,
+  "b_PITPH_per_passage": -0.08285071515421545,
+  "weak": [
+   -3.4485,
+   -0.0977,
+   0.1582
+  ],
+  "strong": [
+   0.3043,
+   -0.2354,
+   -0.3163
+  ],
+  "corr_all": 0.6040927834920268,
+  "corr_out_of_sample": -0.9686617216127871,
+  "oos_years": [
+   1997,
+   1998,
+   1999,
+   2018
+  ],
+  "rmse_logit": 0.9431218647116834,
+  "snake_only_regression": {
+   "b": [
+    -2.201210642603595,
+    -0.09267538219485175,
+    -0.3906806819086809
+   ],
+   "se": [
+    0.7692331735216148,
+    0.036554789430709556,
+    0.26590768286268635
+   ],
+   "R2": 0.41386000711263904
+  }
+ }
+}
+                    config  SAR_chinook_mean  SAR_chinook_change_pct  SAR_steelhead_mean  SAR_steelhead_change_pct  E_lost_mean_aMW  Cap_lost_MW  WTT_mean  rel_chinook_ge2  rel_steelhead_ge2  pareto_chinook  pareto_steelhead
+0                 keep all              0.68                    0.00                1.03                      0.00             0.00            0     18.86             0.00               0.11            True              True
+1               remove IHR              0.81                   19.71                1.32                     28.32           193.35          603     17.11             0.00               0.21            True              True
+2               remove LGS              0.86                   26.72                1.46                     41.85           232.39          810     16.36             0.00               0.32            True              True
+3               remove LGR              0.83                   22.60                1.38                     33.75           237.13          810     16.79             0.00               0.25           False             False
+4               remove LMN              0.82                   21.19                1.35                     31.20           237.13          810     16.95             0.00               0.25           False             False
+5           remove LGS+IHR              1.03                   52.08                1.88                     83.09           425.74         1413     14.61             0.00               0.39            True              True
+6           remove LMN+IHR              0.99                   45.36                1.74                     69.11           430.48         1413     15.20             0.00               0.36           False             False
+7           remove LGR+IHR              1.00                   47.08                1.77                     72.49           430.48         1413     15.04             0.00               0.36           False             False
+8           remove LGS+LMN              1.05                   53.99                1.93                     87.26           469.52         1620     14.45             0.00               0.39           False             False
+9           remove LGR+LGS              1.06                   55.82                1.96                     91.06           469.52         1620     14.29             0.00               0.39            True              True
+10          remove LGR+LMN              1.01                   48.93                1.81                     76.42           474.26         1620     14.88             0.00               0.36           False             False
+11      remove LGR+LGS+IHR              1.27                   87.43                2.55                    147.91           662.87         2223     12.53             0.00               0.64            True              True
+12      remove LGS+LMN+IHR              1.26                   85.19                2.50                    142.83           662.87         2223     12.70             0.00               0.61           False             False
+13      remove LGR+LMN+IHR              1.22                   79.04                2.35                    128.58           667.61         2223     13.13             0.00               0.61           False             False
+14      remove LGR+LGS+LMN              1.29                   89.82                2.61                    153.64           706.65         2430     12.38             0.00               0.68            True              True
+15  remove LGR+LGS+LMN+IHR              1.55                  128.83                3.40                    230.67           900.00         3033     10.62             0.11               0.86            True              True
+    SAR_target_pct             best_config  E_lost_aMW  SAR_pct
+0            0.679                keep all         0.0    0.679
+1            0.812              remove IHR       193.4    0.812
+2            0.823              remove LGS       232.4    0.860
+5            0.987          remove LGS+IHR       425.7    1.032
+9            1.045          remove LGR+LGS       469.5    1.058
+11           1.215      remove LGR+LGS+IHR       662.9    1.272
+14           1.288      remove LGR+LGS+LMN       706.6    1.288
+15           1.553  remove LGR+LGS+LMN+IHR       900.0    1.553
+   SAR_target_pct                  config  E_lost_aMW
+0           0.640              remove IHR       193.4
+1           0.807              remove LGS       232.4
+2           0.975          remove LGS+IHR       425.7
+3           1.143      remove LGR+LGS+IHR       662.9
+4           1.311  remove LGR+LGS+LMN+IHR       900.0
+5           1.479  remove LGR+LGS+LMN+IHR       900.0
+                             check  observed_TWh  modeled_TWh  error_pct
+0              Little Goose FY2011          2.90         2.41     -17.00
+1              Little Goose FY2015          1.77         1.47     -17.01
+2          Lower Monumental FY2011          3.38         2.46     -27.34
+3        Ice Harbor long-term mean          1.34         1.69      26.31
+4  All four, long-term mean (LSRD)          7.88         7.88       0.00
+scenario                central  fish effect strong  fish effect weak  mean flow 120 kcfs  mean flow 80 kcfs  v_free 1 m/s  v_free 3 m/s
+config                                                                                                                                  
+keep all                   True                True              True                True               True          True          True
+remove IHR                 True                True              True                True               True          True          True
+remove LGR                False               False             False               False              False         False         False
+remove LGR+IHR            False               False             False               False              False         False         False
+remove LGR+LGS             True                True              True                True               True          True          True
+remove LGR+LGS+IHR         True                True              True                True               True          True          True
+remove LGR+LGS+LMN         True                True              True                True               True          True          True
+remove LGR+LGS+LMN+IHR     True                True              True                True               True          True          True
+remove LGR+LMN            False               False             False               False              False         False         False
+remove LGR+LMN+IHR        False               False             False               False              False         False         False
+remove LGS                 True                True              True                True               True          True          True
+remove LGS+IHR             True                True              True                True               True          True          True
+remove LGS+LMN            False               False             False               False              False         False         False
+remove LGS+LMN+IHR        False               False             False               False              False         False         False
+remove LMN                False               False             False               False              False         False         False
+remove LMN+IHR            False               False             False               False              False         False         False

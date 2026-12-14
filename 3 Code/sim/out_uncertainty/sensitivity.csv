@@ -1,0 +1,18 @@
+parameter,"Chinook SAR, remove all four","Chinook SAR gain, remove all four","Steelhead SAR, remove LGS+IHR","Steelhead SAR gain, remove all four","Energy lost, remove IHR",Is remove IHR non-dominated? (Chinook),Is remove LGR non-dominated? (Chinook)
+chinook_bWTT,0.393,0.503,0.006,0.005,0.008,0.009,0.014
+chinook_bPITPH,0.19,0.233,0.011,0.011,0.009,0.011,0.015
+chinook_bSST,0.028,0.015,0.008,0.008,0.014,0.01,0.005
+chinook_bUpwelling,0.108,0.069,0.008,0.008,0.007,0.005,0.014
+chinook_b0_err,0.22,0.113,0.014,0.015,0.007,0.004,0.01
+steelhead_bWTT,0.01,0.01,0.53,0.634,0.012,0.01,0.009
+steelhead_bPITPH,0.005,0.005,0.077,0.139,0.009,0.012,0.012
+steelhead_bSST,0.008,0.008,0.014,0.011,0.01,0.01,0.017
+steelhead_bUpwelling,0.008,0.008,0.017,0.015,0.01,0.011,0.018
+steelhead_b0_err,0.009,0.011,0.334,0.127,0.01,0.01,0.013
+v_free_ms,0.021,0.028,0.026,0.046,0.009,0.01,0.01
+pitph_lambda,0.009,0.009,0.006,0.008,0.016,0.007,0.007
+Efac_LGR,0.008,0.008,0.014,0.014,0.084,0.062,0.335
+Efac_LGS,0.008,0.008,0.014,0.013,0.096,0.11,0.319
+Efac_LMN,0.006,0.005,0.008,0.009,0.094,0.049,0.011
+Efac_IHR,0.008,0.007,0.011,0.008,0.727,0.412,0.006
+mcnary_ft,0.009,0.008,0.012,0.012,0.02,0.009,0.006

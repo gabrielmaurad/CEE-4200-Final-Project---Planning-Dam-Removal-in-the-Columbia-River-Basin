@@ -1,0 +1,17 @@
+config,SAR_chinook_mean_v2,SAR_steelhead_mean_v2,E_lost_mean_aMW_v2,pareto_chinook_v2,SAR_chinook_mean_v1,SAR_steelhead_mean_v1,E_lost_mean_aMW_v1,pareto_chinook_v1
+keep all,0.745,1.011,0.0,True,0.679,1.028,0.0,True
+remove IHR,0.898,1.329,190.841,True,0.812,1.319,193.352,True
+remove LGS,0.993,1.534,229.588,True,0.86,1.458,232.388,True
+remove LGR,0.947,1.415,237.104,False,0.832,1.375,237.13,False
+remove LMN,0.937,1.388,242.475,False,0.823,1.349,237.13,False
+remove LGS+IHR,1.201,2.034,420.429,True,1.032,1.882,425.74,True
+remove LGR+IHR,1.145,1.873,427.945,False,0.998,1.773,430.482,False
+remove LMN+IHR,1.133,1.836,433.316,False,0.987,1.738,430.482,False
+remove LGR+LGS,1.267,2.169,466.693,True,1.058,1.964,469.518,True
+remove LGS+LMN,1.254,2.124,472.064,False,1.045,1.925,469.518,False
+remove LGR+LMN,1.195,1.957,479.58,False,1.011,1.814,474.26,False
+remove LGR+LGS+IHR,1.537,2.894,657.533,True,1.272,2.549,662.87,True
+remove LGS+LMN+IHR,1.52,2.832,662.904,False,1.257,2.496,662.87,False
+remove LGR+LMN+IHR,1.449,2.606,670.42,False,1.215,2.35,667.612,False
+remove LGR+LGS+LMN,1.604,3.025,709.168,True,1.288,2.607,706.648,True
+remove LGR+LGS+LMN+IHR,1.95,4.06,900.008,True,1.553,3.399,900.0,True

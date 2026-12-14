@@ -1,0 +1,38 @@
+year,meanSAR,lowerCI,upperCI,meanJuvArrivalDay,juvCount,medianJuvArrivalDay,SE,juvMinArrivalDay,juvMaxArrivalDate,adultCount,juv5%ArrivalDay,juv95%ArrivalDay,ocean2Count,ocean3Count,ocean4Count,juvLoc,adultLoc,reachName,srrtName
+2000,2.58986696858194,2.21951892791543,2.96021500924845,126,7066,121,0.188953081972711,93,299,183,104,179,85,98,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2001,0.176356117732912,0.112225664140695,0.240486571325128,126,16444,121,0.0327196191797022,89,237,29,109,152,18,11,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2002,1.05702364394993,0.722719730814716,1.39132755708514,129,3595,124,0.170563220987354,84,248,38,104,181,30,8,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2003,0.231702330652855,0.121685711713523,0.341718949592188,124,7337,121,0.0561309280302717,84,321,17,94,160,12,5,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2004,0.179291797400269,0.100784176270201,0.257799418530337,129,11155,126,0.0400549087398305,86,207,20,98,171,16,3,1,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2005,0.113871635610766,0.0466161244942528,0.181127146727279,125,9660,125,0.0343140362839353,89,185,11,105,155,4,7,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2006,0.706401766004415,0.462512052773719,0.950291479235111,120,4530,119,0.124433527158519,88,316,32,98,152,26,6,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2007,0.812215724496426,0.587997165685904,1.03643428330695,117,6156,115,0.114397223882919,84,187,50,99,140,40,10,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2008,2.37722048066876,2.03597616565004,2.71846479568747,126,7656,127,0.174104242356487,90,305,182,107,145,152,30,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2009,1.5,1.26859811973824,1.73140188026176,120,10600,117,0.118062183807022,86,302,159,102,141,113,46,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2010,0.664010624169987,0.458915935001883,0.869105313338091,130,6024,128,0.104640147534747,90,197,40,113,157,30,10,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2011,0.340358685691844,0.248005709144343,0.432711662239346,121,15278,120,0.04711886558546,83,320,52,96,146,45,7,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2012,1.06616257088847,0.891120527563292,1.24120461421365,113,13225,114,0.0893071649618248,82,192,141,91,142,132,9,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2013,1.25457396759017,0.966605729788574,1.54254220539177,122,5739,128,0.146922570306938,83,286,72,98,139,57,15,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2014,0.469981807155852,0.353269053631001,0.586694560680703,115,13192,113,0.059547323226965,79,195,62,95,143,54,8,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2015,NA,NA,NA,114,3231,114,NA,80,208,6,90,138,6,0,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2016,0.243653226440305,0.157985417541036,0.329321035339574,111,12723,107,0.0437080657649331,82,214,31,101,132,26,5,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2017,0.21997360316762,0.123672015002785,0.316275191332455,112,9092,110,0.0491334633494055,81,201,20,99,139,15,5,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2018,0.45805522837325,0.306649274189739,0.60946118255676,115,7641,111,0.0772479358079137,88,183,35,98,140,35,0,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2019,0.514886948735169,0.305001134829567,0.724772762640771,116,4467,115,0.10708459893143,84,178,23,95,145,16,7,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2020,1.5348007138608,1.27198302565566,1.79761840206594,122,8405,118,0.134090657247521,88,200,129,108,152,113,16,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2021,0.631468163480091,0.486067723899604,0.776868603060578,128,11402,126,0.0741838977451465,85,187,72,107,156,65,7,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2022,0.792826805096744,0.623951443921364,0.961702166272123,128,10595,126,0.0861608985588672,85,320,84,109,155,71,13,0,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2023,0.720620842572062,0.525460871547008,0.915780813597116,131,7216,125,0.099571413788293,91,203,52,105,176,45,7,NA,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2024,0.312337324310255,0.168270358021709,0.456404290598801,118,5763,111,0.0735035542288501,87,205,18,95,161,18,NA,NA,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2025,NA,NA,NA,119,5535,117,NA,61,305,0,90,163,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+2026,NA,NA,NA,107,6631,104,NA,76,202,0,87,150,NA,NA,NA,Lower Granite,Lower Granite,Lower Granite (In-river Only) to Lower Granite Adult,PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+Notes:
+Columbia River DART
+Smolt-to-Adult Return (SAR) Survival Lower Granite (Juvenile) to Lower Granite (Adult)
+PIT-Tagged Snake River Spring/Summer Chinook ESU (Wild)
+In-River Only; Adult 0;1-Year Detections Excluded
+As of 2024-03-22; a minimum requirement of 7 adults detected within each pooled period for SAR Survival calculations has been introduced.
+Generated 05 Nov 2026 16:11:39 PST. DART PIT Tag Smolt-to-Adult Return (SAR) Survival www.cbr.washington.edu/dart/query/pit_sar_esu.
+
+"DART Data Citation. Columbia River DART, Columbia Basin Research, University of Washington. (2026). PIT Tag Smolt-to-Adult Return (SAR) Survival. Available from https://www.cbr.washington.edu/dart/query/pit_sar_esu."
+

@@ -1,0 +1,5 @@
+dam,name,river_mile,res_length_mi,storage_af,storage_src,nameplate_MW,overload_MW,hyd_cap_kcfs,head_ft,head_src
+LGR,Lower Granite,107.5,39.3,483800,USACE Walla Walla pertinent data,810,932,130,100,USACE: pool 738 to low-flow tailwater 638
+LGS,Little Goose,70.3,37.2,565200,USACE Walla Walla (archived project page),810,932,130,98,USACE: pool 638 to tailwater 540
+LMN,Lower Monumental,41.6,28.7,432000,Wikipedia infobox (verify vs NID),810,930,130,100,pool 540 to Ice Harbor pool ~440 (approx.)
+IHR,Ice Harbor,9.7,31.9,406500,National Inventory of Dams (via snoflo.org),603,693,106,100,pool 440 to McNary pool ~340 (approx.)

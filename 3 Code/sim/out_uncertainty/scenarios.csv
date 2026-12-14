@@ -1,0 +1,81 @@
+scenario,n_years,config,E_lost,SAR_chinook,SAR_steelhead
+historical 1994-2021,28,keep all,0.0,0.745,1.011
+historical 1994-2021,28,remove IHR,190.839,0.898,1.329
+historical 1994-2021,28,remove LMN,242.473,0.937,1.388
+historical 1994-2021,28,remove LMN+IHR,433.312,1.133,1.836
+historical 1994-2021,28,remove LGS,229.586,0.993,1.534
+historical 1994-2021,28,remove LGS+IHR,420.425,1.201,2.034
+historical 1994-2021,28,remove LGS+LMN,472.059,1.254,2.124
+historical 1994-2021,28,remove LGS+LMN+IHR,662.898,1.52,2.832
+historical 1994-2021,28,remove LGR,237.102,0.947,1.415
+historical 1994-2021,28,remove LGR+IHR,427.941,1.145,1.873
+historical 1994-2021,28,remove LGR+LMN,479.575,1.195,1.957
+historical 1994-2021,28,remove LGR+LMN+IHR,670.414,1.449,2.606
+historical 1994-2021,28,remove LGR+LGS,466.688,1.267,2.169
+historical 1994-2021,28,remove LGR+LGS+IHR,657.527,1.537,2.894
+historical 1994-2021,28,remove LGR+LGS+LMN,709.161,1.604,3.025
+historical 1994-2021,28,remove LGR+LGS+LMN+IHR,900.0,1.95,4.06
+warm ocean (SST top third),10,keep all,0.0,0.537,1.01
+warm ocean (SST top third),10,remove IHR,185.351,0.639,1.297
+warm ocean (SST top third),10,remove LMN,233.936,0.666,1.353
+warm ocean (SST top third),10,remove LMN+IHR,419.287,0.794,1.748
+warm ocean (SST top third),10,remove LGS,231.731,0.703,1.477
+warm ocean (SST top third),10,remove LGS+IHR,417.083,0.84,1.912
+warm ocean (SST top third),10,remove LGS+LMN,465.667,0.876,1.998
+warm ocean (SST top third),10,remove LGS+LMN+IHR,651.018,1.049,2.604
+warm ocean (SST top third),10,remove LGR,238.404,0.675,1.374
+warm ocean (SST top third),10,remove LGR+IHR,423.755,0.805,1.775
+warm ocean (SST top third),10,remove LGR+LMN,472.34,0.84,1.854
+warm ocean (SST top third),10,remove LGR+LMN+IHR,657.691,1.005,2.413
+warm ocean (SST top third),10,remove LGR+LGS,470.135,0.888,2.031
+warm ocean (SST top third),10,remove LGR+LGS+IHR,655.486,1.064,2.65
+warm ocean (SST top third),10,remove LGR+LGS+LMN,704.071,1.111,2.77
+warm ocean (SST top third),10,remove LGR+LGS+LMN+IHR,889.422,1.335,3.641
+cool ocean (SST bottom third),10,keep all,0.0,1.024,1.122
+cool ocean (SST bottom third),10,remove IHR,191.449,1.228,1.48
+cool ocean (SST bottom third),10,remove LMN,253.236,1.286,1.549
+cool ocean (SST bottom third),10,remove LMN+IHR,444.685,1.544,2.051
+cool ocean (SST bottom third),10,remove LGS,227.761,1.356,1.72
+cool ocean (SST bottom third),10,remove LGS+IHR,419.21,1.629,2.281
+cool ocean (SST bottom third),10,remove LGS+LMN,480.997,1.707,2.387
+cool ocean (SST bottom third),10,remove LGS+LMN+IHR,672.446,2.054,3.177
+cool ocean (SST bottom third),10,remove LGR,238.993,1.295,1.581
+cool ocean (SST bottom third),10,remove LGR+IHR,430.442,1.555,2.094
+cool ocean (SST bottom third),10,remove LGR+LMN,492.229,1.63,2.192
+cool ocean (SST bottom third),10,remove LGR+LMN+IHR,683.678,1.961,2.916
+cool ocean (SST bottom third),10,remove LGR+LGS,466.754,1.719,2.437
+cool ocean (SST bottom third),10,remove LGR+LGS+IHR,658.203,2.07,3.246
+cool ocean (SST bottom third),10,remove LGR+LGS+LMN,719.99,2.168,3.397
+cool ocean (SST bottom third),10,remove LGR+LGS+LMN+IHR,911.439,2.615,4.541
+dry springs (flow bottom third),10,keep all,0.0,0.43,0.335
+dry springs (flow bottom third),10,remove IHR,151.261,0.562,0.519
+dry springs (flow bottom third),10,remove LMN,186.428,0.59,0.55
+dry springs (flow bottom third),10,remove LMN+IHR,337.688,0.772,0.854
+dry springs (flow bottom third),10,remove LGS,177.752,0.645,0.647
+dry springs (flow bottom third),10,remove LGS+IHR,329.013,0.844,1.005
+dry springs (flow bottom third),10,remove LGS+LMN,364.18,0.886,1.064
+dry springs (flow bottom third),10,remove LGS+LMN+IHR,515.441,1.159,1.652
+dry springs (flow bottom third),10,remove LGR,179.766,0.603,0.574
+dry springs (flow bottom third),10,remove LGR+IHR,331.027,0.788,0.891
+dry springs (flow bottom third),10,remove LGR+LMN,366.194,0.828,0.944
+dry springs (flow bottom third),10,remove LGR+LMN+IHR,517.454,1.084,1.465
+dry springs (flow bottom third),10,remove LGR+LGS,357.518,0.905,1.111
+dry springs (flow bottom third),10,remove LGR+LGS+IHR,508.779,1.185,1.725
+dry springs (flow bottom third),10,remove LGR+LGS+LMN,543.946,1.243,1.825
+dry springs (flow bottom third),10,remove LGR+LGS+LMN+IHR,695.207,1.627,2.83
+wet springs (flow top third),10,keep all,0.0,0.881,1.671
+wet springs (flow top third),10,remove IHR,228.99,1.026,2.091
+wet springs (flow top third),10,remove LMN,293.999,1.063,2.167
+wet springs (flow top third),10,remove LMN+IHR,522.989,1.238,2.71
+wet springs (flow top third),10,remove LGS,275.112,1.107,2.347
+wet springs (flow top third),10,remove LGS+IHR,504.102,1.289,2.934
+wet springs (flow top third),10,remove LGS+LMN,569.111,1.336,3.041
+wet springs (flow top third),10,remove LGS+LMN+IHR,798.101,1.555,3.798
+wet springs (flow top third),10,remove LGR,289.554,1.07,2.195
+wet springs (flow top third),10,remove LGR+IHR,518.544,1.246,2.745
+wet springs (flow top third),10,remove LGR+LMN,583.553,1.292,2.845
+wet springs (flow top third),10,remove LGR+LMN+IHR,812.543,1.503,3.554
+wet springs (flow top third),10,remove LGR+LGS,564.666,1.345,3.081
+wet springs (flow top third),10,remove LGR+LGS+IHR,793.656,1.566,3.847
+wet springs (flow top third),10,remove LGR+LGS+LMN,858.665,1.623,3.986
+wet springs (flow top third),10,remove LGR+LGS+LMN+IHR,1087.655,1.888,4.969

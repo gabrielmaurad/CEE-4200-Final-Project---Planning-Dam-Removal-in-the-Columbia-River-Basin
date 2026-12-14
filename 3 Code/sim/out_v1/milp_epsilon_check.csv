@@ -1,0 +1,7 @@
+SAR_target_pct,config,E_lost_aMW
+0.64,remove IHR,193.4
+0.807,remove LGS,232.4
+0.975,remove LGS+IHR,425.7
+1.143,remove LGR+LGS+IHR,662.9
+1.311,remove LGR+LGS+LMN+IHR,900.0
+1.479,remove LGR+LGS+LMN+IHR,900.0

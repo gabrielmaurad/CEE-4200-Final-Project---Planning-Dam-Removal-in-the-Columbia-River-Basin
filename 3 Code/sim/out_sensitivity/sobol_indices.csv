@@ -1,0 +1,103 @@
+output,output_label,factor,factor_label,S1,S1_ci95,ST,ST_ci95,interactions
+Y1,"Chinook mean SAR, remove all four",chinook_bWTT,Chinook: WTT coefficient,0.4023,0.1048,0.4203,0.0202,0.0181
+Y1,"Chinook mean SAR, remove all four",chinook_bPITPH,Chinook: PITPH coefficient,0.1991,0.0706,0.2139,0.0125,0.0149
+Y1,"Chinook mean SAR, remove all four",chinook_bSST,Chinook: SST coefficient,0.0268,0.0282,0.0286,0.0023,0.0018
+Y1,"Chinook mean SAR, remove all four",chinook_bUpwelling,Chinook: upwelling coefficient,0.0798,0.049,0.0867,0.0052,0.0069
+Y1,"Chinook mean SAR, remove all four",chinook_b0_err,Chinook: intercept calibration,0.2444,0.0903,0.2603,0.0145,0.0159
+Y1,"Chinook mean SAR, remove all four",steelhead_bWTT,Steelhead: WTT coefficient,0.0,0.0,0.0,0.0,0.0
+Y1,"Chinook mean SAR, remove all four",steelhead_bPITPH,Steelhead: PITPH coefficient,0.0,0.0,0.0,0.0,0.0
+Y1,"Chinook mean SAR, remove all four",steelhead_bSST,Steelhead: SST coefficient,0.0,0.0,0.0,0.0,0.0
+Y1,"Chinook mean SAR, remove all four",steelhead_bUpwelling,Steelhead: upwelling coefficient,0.0,0.0,0.0,0.0,0.0
+Y1,"Chinook mean SAR, remove all four",steelhead_b0_err,Steelhead: intercept calibration,0.0,0.0,0.0,0.0,0.0
+Y1,"Chinook mean SAR, remove all four",v_free_ms,Free-flowing velocity (1–3 m/s),0.0193,0.0235,0.0228,0.0016,0.0035
+Y1,"Chinook mean SAR, remove all four",pitph_lambda,PITPH split (spill vs equal),0.0,0.0,0.0,0.0,-0.0
+Y1,"Chinook mean SAR, remove all four",Efac_LGR,"Energy error, LGR",0.0,0.0,0.0,0.0,0.0
+Y1,"Chinook mean SAR, remove all four",Efac_LGS,"Energy error, LGS",0.0,0.0,0.0,0.0,0.0
+Y1,"Chinook mean SAR, remove all four",Efac_LMN,"Energy error, LMN",0.0,0.0,0.0,0.0,0.0
+Y1,"Chinook mean SAR, remove all four",Efac_IHR,"Energy error, IHR",0.0,0.0,0.0,0.0,0.0
+Y1,"Chinook mean SAR, remove all four",mcnary_ft,McNary pool (335–340 ft),0.0,0.0,0.0,0.0,0.0
+Y2,"Chinook SAR gain, remove all four",chinook_bWTT,Chinook: WTT coefficient,0.5079,0.0987,0.5331,0.028,0.0252
+Y2,"Chinook SAR gain, remove all four",chinook_bPITPH,Chinook: PITPH coefficient,0.2399,0.0648,0.2587,0.0136,0.0188
+Y2,"Chinook SAR gain, remove all four",chinook_bSST,Chinook: SST coefficient,0.0112,0.0144,0.0124,0.0011,0.0012
+Y2,"Chinook SAR gain, remove all four",chinook_bUpwelling,Chinook: upwelling coefficient,0.0456,0.0274,0.0519,0.0035,0.0063
+Y2,"Chinook SAR gain, remove all four",chinook_b0_err,Chinook: intercept calibration,0.1325,0.0499,0.15,0.0092,0.0175
+Y2,"Chinook SAR gain, remove all four",steelhead_bWTT,Steelhead: WTT coefficient,0.0,0.0,0.0,0.0,0.0
+Y2,"Chinook SAR gain, remove all four",steelhead_bPITPH,Steelhead: PITPH coefficient,0.0,0.0,0.0,0.0,0.0
+Y2,"Chinook SAR gain, remove all four",steelhead_bSST,Steelhead: SST coefficient,0.0,0.0,0.0,0.0,0.0
+Y2,"Chinook SAR gain, remove all four",steelhead_bUpwelling,Steelhead: upwelling coefficient,0.0,0.0,0.0,0.0,0.0
+Y2,"Chinook SAR gain, remove all four",steelhead_b0_err,Steelhead: intercept calibration,0.0,0.0,0.0,0.0,0.0
+Y2,"Chinook SAR gain, remove all four",v_free_ms,Free-flowing velocity (1–3 m/s),0.0278,0.0212,0.0331,0.0022,0.0053
+Y2,"Chinook SAR gain, remove all four",pitph_lambda,PITPH split (spill vs equal),0.0,0.0,0.0,0.0,-0.0
+Y2,"Chinook SAR gain, remove all four",Efac_LGR,"Energy error, LGR",0.0,0.0,0.0,0.0,0.0
+Y2,"Chinook SAR gain, remove all four",Efac_LGS,"Energy error, LGS",0.0,0.0,0.0,0.0,0.0
+Y2,"Chinook SAR gain, remove all four",Efac_LMN,"Energy error, LMN",0.0,0.0,0.0,0.0,0.0
+Y2,"Chinook SAR gain, remove all four",Efac_IHR,"Energy error, IHR",0.0,0.0,0.0,0.0,0.0
+Y2,"Chinook SAR gain, remove all four",mcnary_ft,McNary pool (335–340 ft),0.0,0.0,0.0,0.0,0.0
+Y3,"Steelhead mean SAR, remove LGS+IHR",chinook_bWTT,Chinook: WTT coefficient,0.0,0.0,0.0,0.0,0.0
+Y3,"Steelhead mean SAR, remove LGS+IHR",chinook_bPITPH,Chinook: PITPH coefficient,0.0,0.0,0.0,0.0,0.0
+Y3,"Steelhead mean SAR, remove LGS+IHR",chinook_bSST,Chinook: SST coefficient,0.0,0.0,0.0,0.0,0.0
+Y3,"Steelhead mean SAR, remove LGS+IHR",chinook_bUpwelling,Chinook: upwelling coefficient,0.0,0.0,0.0,0.0,0.0
+Y3,"Steelhead mean SAR, remove LGS+IHR",chinook_b0_err,Chinook: intercept calibration,0.0,0.0,0.0,0.0,0.0
+Y3,"Steelhead mean SAR, remove LGS+IHR",steelhead_bWTT,Steelhead: WTT coefficient,0.5395,0.1246,0.5718,0.0286,0.0323
+Y3,"Steelhead mean SAR, remove LGS+IHR",steelhead_bPITPH,Steelhead: PITPH coefficient,0.0808,0.0394,0.0805,0.005,-0.0003
+Y3,"Steelhead mean SAR, remove LGS+IHR",steelhead_bSST,Steelhead: SST coefficient,0.004,0.0112,0.0053,0.0006,0.0014
+Y3,"Steelhead mean SAR, remove LGS+IHR",steelhead_bUpwelling,Steelhead: upwelling coefficient,0.0082,0.0162,0.0103,0.001,0.0021
+Y3,"Steelhead mean SAR, remove LGS+IHR",steelhead_b0_err,Steelhead: intercept calibration,0.3242,0.0906,0.3426,0.0193,0.0184
+Y3,"Steelhead mean SAR, remove LGS+IHR",v_free_ms,Free-flowing velocity (1–3 m/s),0.0148,0.0194,0.0181,0.0012,0.0033
+Y3,"Steelhead mean SAR, remove LGS+IHR",pitph_lambda,PITPH split (spill vs equal),0.0,0.0013,0.0001,0.0,0.0001
+Y3,"Steelhead mean SAR, remove LGS+IHR",Efac_LGR,"Energy error, LGR",0.0,0.0,0.0,0.0,0.0
+Y3,"Steelhead mean SAR, remove LGS+IHR",Efac_LGS,"Energy error, LGS",0.0,0.0,0.0,0.0,0.0
+Y3,"Steelhead mean SAR, remove LGS+IHR",Efac_LMN,"Energy error, LMN",0.0,0.0,0.0,0.0,0.0
+Y3,"Steelhead mean SAR, remove LGS+IHR",Efac_IHR,"Energy error, IHR",0.0,0.0,0.0,0.0,0.0
+Y3,"Steelhead mean SAR, remove LGS+IHR",mcnary_ft,McNary pool (335–340 ft),0.0,0.0,0.0,0.0,0.0
+Y4,"Steelhead SAR gain, remove all four",chinook_bWTT,Chinook: WTT coefficient,0.0,0.0,0.0,0.0,0.0
+Y4,"Steelhead SAR gain, remove all four",chinook_bPITPH,Chinook: PITPH coefficient,0.0,0.0,0.0,0.0,0.0
+Y4,"Steelhead SAR gain, remove all four",chinook_bSST,Chinook: SST coefficient,0.0,0.0,0.0,0.0,0.0
+Y4,"Steelhead SAR gain, remove all four",chinook_bUpwelling,Chinook: upwelling coefficient,0.0,0.0,0.0,0.0,0.0
+Y4,"Steelhead SAR gain, remove all four",chinook_b0_err,Chinook: intercept calibration,0.0,0.0,0.0,0.0,0.0
+Y4,"Steelhead SAR gain, remove all four",steelhead_bWTT,Steelhead: WTT coefficient,0.6411,0.0978,0.6977,0.0341,0.0565
+Y4,"Steelhead SAR gain, remove all four",steelhead_bPITPH,Steelhead: PITPH coefficient,0.1539,0.0432,0.1664,0.0108,0.0125
+Y4,"Steelhead SAR gain, remove all four",steelhead_bSST,Steelhead: SST coefficient,0.0013,0.003,0.0011,0.0001,-0.0002
+Y4,"Steelhead SAR gain, remove all four",steelhead_bUpwelling,Steelhead: upwelling coefficient,0.0028,0.0086,0.0062,0.0005,0.0033
+Y4,"Steelhead SAR gain, remove all four",steelhead_b0_err,Steelhead: intercept calibration,0.1121,0.035,0.1291,0.009,0.017
+Y4,"Steelhead SAR gain, remove all four",v_free_ms,Free-flowing velocity (1–3 m/s),0.0343,0.0196,0.047,0.0037,0.0127
+Y4,"Steelhead SAR gain, remove all four",pitph_lambda,PITPH split (spill vs equal),-0.0,0.0,0.0,0.0,0.0
+Y4,"Steelhead SAR gain, remove all four",Efac_LGR,"Energy error, LGR",0.0,0.0,0.0,0.0,0.0
+Y4,"Steelhead SAR gain, remove all four",Efac_LGS,"Energy error, LGS",0.0,0.0,0.0,0.0,0.0
+Y4,"Steelhead SAR gain, remove all four",Efac_LMN,"Energy error, LMN",0.0,0.0,0.0,0.0,0.0
+Y4,"Steelhead SAR gain, remove all four",Efac_IHR,"Energy error, IHR",0.0,0.0,0.0,0.0,0.0
+Y4,"Steelhead SAR gain, remove all four",mcnary_ft,McNary pool (335–340 ft),0.0,0.0,0.0,0.0,0.0
+Y5,Is IHR alone on the Pareto front? (0/1),chinook_bWTT,Chinook: WTT coefficient,0.0,0.0,0.0,0.0,0.0
+Y5,Is IHR alone on the Pareto front? (0/1),chinook_bPITPH,Chinook: PITPH coefficient,0.0,0.0,0.0,0.0,0.0
+Y5,Is IHR alone on the Pareto front? (0/1),chinook_bSST,Chinook: SST coefficient,0.0,0.0,0.0,0.0,0.0
+Y5,Is IHR alone on the Pareto front? (0/1),chinook_bUpwelling,Chinook: upwelling coefficient,0.0,0.0,0.0,0.0,0.0
+Y5,Is IHR alone on the Pareto front? (0/1),chinook_b0_err,Chinook: intercept calibration,0.0,0.0,0.0,0.0,0.0
+Y5,Is IHR alone on the Pareto front? (0/1),steelhead_bWTT,Steelhead: WTT coefficient,0.0,0.0,0.0,0.0,0.0
+Y5,Is IHR alone on the Pareto front? (0/1),steelhead_bPITPH,Steelhead: PITPH coefficient,0.0,0.0,0.0,0.0,0.0
+Y5,Is IHR alone on the Pareto front? (0/1),steelhead_bSST,Steelhead: SST coefficient,0.0,0.0,0.0,0.0,0.0
+Y5,Is IHR alone on the Pareto front? (0/1),steelhead_bUpwelling,Steelhead: upwelling coefficient,0.0,0.0,0.0,0.0,0.0
+Y5,Is IHR alone on the Pareto front? (0/1),steelhead_b0_err,Steelhead: intercept calibration,0.0,0.0,0.0,0.0,0.0
+Y5,Is IHR alone on the Pareto front? (0/1),v_free_ms,Free-flowing velocity (1–3 m/s),0.0,0.0,0.0,0.0,0.0
+Y5,Is IHR alone on the Pareto front? (0/1),pitph_lambda,PITPH split (spill vs equal),0.0,0.0,0.0,0.0,0.0
+Y5,Is IHR alone on the Pareto front? (0/1),Efac_LGR,"Energy error, LGR",0.0653,0.0286,0.2007,0.0181,0.1354
+Y5,Is IHR alone on the Pareto front? (0/1),Efac_LGS,"Energy error, LGS",0.0878,0.0401,0.2998,0.0213,0.212
+Y5,Is IHR alone on the Pareto front? (0/1),Efac_LMN,"Energy error, LMN",0.0514,0.0272,0.1858,0.0187,0.1344
+Y5,Is IHR alone on the Pareto front? (0/1),Efac_IHR,"Energy error, IHR",0.41,0.0565,0.7671,0.0315,0.357
+Y5,Is IHR alone on the Pareto front? (0/1),mcnary_ft,McNary pool (335–340 ft),-0.0043,0.0187,0.0642,0.0118,0.0685
+Y6,Is LGR alone on the Pareto front? (0/1),chinook_bWTT,Chinook: WTT coefficient,0.0,0.0,0.0,0.0,0.0
+Y6,Is LGR alone on the Pareto front? (0/1),chinook_bPITPH,Chinook: PITPH coefficient,0.0,0.0,0.0,0.0,0.0
+Y6,Is LGR alone on the Pareto front? (0/1),chinook_bSST,Chinook: SST coefficient,0.0,0.0,0.0,0.0,0.0
+Y6,Is LGR alone on the Pareto front? (0/1),chinook_bUpwelling,Chinook: upwelling coefficient,0.0,0.0,0.0,0.0,0.0
+Y6,Is LGR alone on the Pareto front? (0/1),chinook_b0_err,Chinook: intercept calibration,0.0,0.0,0.0,0.0,0.0
+Y6,Is LGR alone on the Pareto front? (0/1),steelhead_bWTT,Steelhead: WTT coefficient,0.0,0.0,0.0,0.0,0.0
+Y6,Is LGR alone on the Pareto front? (0/1),steelhead_bPITPH,Steelhead: PITPH coefficient,0.0,0.0,0.0,0.0,0.0
+Y6,Is LGR alone on the Pareto front? (0/1),steelhead_bSST,Steelhead: SST coefficient,0.0,0.0,0.0,0.0,0.0
+Y6,Is LGR alone on the Pareto front? (0/1),steelhead_bUpwelling,Steelhead: upwelling coefficient,0.0,0.0,0.0,0.0,0.0
+Y6,Is LGR alone on the Pareto front? (0/1),steelhead_b0_err,Steelhead: intercept calibration,0.0,0.0,0.0,0.0,0.0
+Y6,Is LGR alone on the Pareto front? (0/1),v_free_ms,Free-flowing velocity (1–3 m/s),0.0,0.0,0.0,0.0,0.0
+Y6,Is LGR alone on the Pareto front? (0/1),pitph_lambda,PITPH split (spill vs equal),0.0,0.0,0.0005,0.0009,0.0005
+Y6,Is LGR alone on the Pareto front? (0/1),Efac_LGR,"Energy error, LGR",0.3305,0.0511,0.6689,0.0317,0.3384
+Y6,Is LGR alone on the Pareto front? (0/1),Efac_LGS,"Energy error, LGS",0.3364,0.0453,0.6659,0.0294,0.3295
+Y6,Is LGR alone on the Pareto front? (0/1),Efac_LMN,"Energy error, LMN",0.0,0.0,0.001,0.0014,0.001
+Y6,Is LGR alone on the Pareto front? (0/1),Efac_IHR,"Energy error, IHR",0.0,0.0,0.0,0.0,0.0
+Y6,Is LGR alone on the Pareto front? (0/1),mcnary_ft,McNary pool (335–340 ft),0.0,0.0,0.0,0.0,0.0

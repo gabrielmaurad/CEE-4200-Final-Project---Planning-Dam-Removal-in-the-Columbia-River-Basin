@@ -1,0 +1,13 @@
+experiment,species,alpha,config,E_lost_median_aMW,P_goal
+A,chinook,0.5,none (goal not reachable),,
+A,chinook,0.8,none (goal not reachable),,
+A,chinook,0.95,none (goal not reachable),,
+A,steelhead,0.5,remove LGS+IHR,424.0,0.543
+A,steelhead,0.8,remove LGR+LGS+IHR,661.0,0.864
+A,steelhead,0.95,remove LGR+LGS+LMN+IHR,900.0,0.962
+B,chinook,0.5,none (goal not reachable),,
+B,chinook,0.8,none (goal not reachable),,
+B,chinook,0.95,none (goal not reachable),,
+B,steelhead,0.5,remove LGS+IHR,426.0,0.554
+B,steelhead,0.8,remove LGR+LGS+IHR,665.0,0.854
+B,steelhead,0.95,remove LGR+LGS+LMN+IHR,908.0,0.955
